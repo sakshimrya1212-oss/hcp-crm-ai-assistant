@@ -1,0 +1,15 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.db
+
+# Env files (secrets)
+.env
+
+# Node
+node_modules/
+dist/
+
+# OS
+.DS_Store
